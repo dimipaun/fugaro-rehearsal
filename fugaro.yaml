@@ -1,0 +1,16 @@
+version: 1
+project: sandbox
+gcp_project: fugaro-sandbox
+
+git:
+  provider: github
+  base_branch: main
+  pr:
+    labels: [fugaro]
+    reviewers: []
+
+workflows:
+  go:
+    commands:
+      build: go build ./...
+      test: go test ./...
