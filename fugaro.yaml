@@ -1,4 +1,4 @@
-version: 1
+version: 2
 project: sandbox
 gcp_project: fugaro-sandbox
 
@@ -12,5 +12,5 @@ git:
 workflows:
   go:
     commands:
-      build: go build ./...
-      test: go test ./...
+      build: [go build ./...]
+      test: [go test ./...]
